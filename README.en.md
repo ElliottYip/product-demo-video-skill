@@ -1,5 +1,7 @@
 # Product Demo Video Skill
 
+**Workflow snapshot** 2026-10-10 UTC+8 (`2b2254d`). **Engineering check** 2026-12-03 (Los Angeles), covering hybrid layout and screenshot stability regression tests. Run `make verify` at the repository root. Live speech synthesis, browser capture and an end-to-end render await a dated verification run.
+
 Create vertical product explainers from official screenshots, narration and motion design. Product evidence stays readable while titles, captions and transitions give the story its pace.
 
 [中文](README.md) · **English**

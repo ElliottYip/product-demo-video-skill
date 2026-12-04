@@ -5,6 +5,8 @@ description: Create verified Chinese 9:16 AI-product information-feed videos tha
 
 # AI Product Screenshot Video V3
 
+**Workflow snapshot** 2026-10-10 UTC+8 (`2b2254d`). Live speech synthesis, browser capture and an end-to-end render await a dated verification run.
+
 Build a fast, evidence-led short video in which official screenshots prove the narration while typography, cards, captions, particles, and transitions provide motion. Treat screenshots as factual exhibits, not decorative B-roll.
 
 ## Non-negotiable contract
